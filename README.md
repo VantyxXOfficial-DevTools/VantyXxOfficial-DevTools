@@ -1,80 +1,15 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a1a&height=220&section=header&text=VANTYXX&fontColor=ffffff&fontSize=45&animation=fadeIn"/>
-</p><p align="center">
-  <img src="https://i.ibb.co/7k6wZ8H/cyber-war-robot-dark.gif" width="420"/>
-</p><h2 align="center">Ari Setiawan</h2>
-<p align="center">
-System Architect • Automation • AI Control
-</p>---
+# 💫 About Me:
+🧠 About Me<br><br>I design and control automation systems.<br><br>Focused on turning ideas into real, working tools —<br>not just writing code, but building systems that actually run.<br><br>In a world driven by automation,<br>I don’t follow the system.<br><br>I create it.
 
-🧠 Identity
 
-<p align="center">
-Three machines bow.<br>
-One mind commands.<br><br>
-This is not about code.<br>
-This is about control.
-</p>---
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=VantyxXOfficial-DevTools&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=VantyxXOfficial-DevTools&theme=tokyonight&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=VantyxXOfficial-DevTools&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
-⚔️ System War
+---
+[![](https://komarev.com/ghpvc/?username=VantyxXOfficial-DevTools&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<p align="center">
-In a world driven by automation,<br>
-systems replace effort,<br>
-and intelligence replaces repetition.<br><br>I don’t follow systems.<br>
-I design them.
-
-</p>---
-
-🚀 Systems
-
-<p align="center">
-Fixred • Group Creator • Convert Engine • Automation Network
-</p>---
-
-⚙️ Core Technology
-
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30"/>
-</p>---
-
-🤖 Access
-
-<p align="center"><a href="https://t.me/VXOCREATE_BOT">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/telegram.svg" width="26"/>
-</a>   
-
-<a href="https://t.me/VantyxCVFILE_BOT">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/telegram.svg" width="26"/>
-</a>   
-
-<a href="https://t.me/VXOFixCoreSystemBot">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/telegram.svg" width="26"/>
-</a>   
-
-<a href="https://t.me/ChangeCtcBot">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/telegram.svg" width="26"/>
-</a></p>---
-
-📡 Contact
-
-<p align="center">
-<a href="https://t.me/VantyxXOfficial">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/telegram.svg" width="22"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/AriSetiawan-DevTelebot">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" width="22"/>
-</a>
-</p>---
-
-<p align="center">
-<strong>Not everyone builds systems.<br>
-Some control them.</strong>
-</p>---
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:000000&height=140&section=footer"/>
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
